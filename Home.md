@@ -8,7 +8,7 @@ Benvenuto nel manuale utente per la gestione del sito ICT basato su WordPress, s
 
 ## 📚 Indice dei contenuti
 
-### 1. [📌 Introduzione](./Introduzione)
+### 1. [📌 Introduzione](./01-Introduzione)
 - Obiettivi del manuale
 - Destinatari
 - Ambito di applicazione
