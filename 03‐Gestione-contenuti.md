@@ -9,58 +9,28 @@ Per accedere all’area di amministrazione del sito WordPress, è necessario eff
 
 ###  Procedura di accesso
 
-1. Apri il browser e vai all’indirizzo:
-https://[tuo-dominio]/wp-admin
-
+1.  Apri il browser e vai all’indirizzo: https://[tuo-dominio]/wp-admin
 
 2. Inserisci:
    - **Nome utente o indirizzo email**
    - **Password**
 3. Clicca su **Accedi**.
 
-> 🔒 Se abilitata, potrebbe essere richiesta una **verifica in due passaggi (2FA)**.
-
 ---
 
-### 🔄 Recupero password
+### Recupero password
 
 Se hai dimenticato la password:
 1. Clicca su **“Hai perso la password?”** nella schermata di login.
 2. Inserisci il tuo indirizzo email.
 3. Riceverai un’email con un link per impostare una nuova password.
 
-> 📧 Se non ricevi l’email, controlla nella cartella spam oppure contatta il referente tecnico ICT.
+>  Se non ricevi l’email, controlla nella cartella spam oppure contatta il referente tecnico ICT.
 
 ---
 
-### 👥 Account utente
-
-Gli account sono assegnati con un **ruolo specifico**, che determina i permessi:
-
-| Ruolo | Permessi principali |
-|-------|----------------------|
-| **Amministratore** | Controllo completo sul sito |
-| **Editore** | Modifica e pubblicazione di tutti i contenuti |
-| **Autore** | Scrittura e pubblicazione dei propri articoli |
-| **Collaboratore** | Scrittura (ma non pubblicazione) dei propri articoli |
-| **Sottoscrittore** | Solo lettura e aggiornamento del profilo |
 
 >  Gli account vengono creati dagli amministratori del sito. I ruoli possono essere modificati in base alle necessità operative.
-
----
-
-###  Buone pratiche
-
-- Usa **password robuste**: almeno 12 caratteri con lettere, numeri e simboli.
-- Non condividere le credenziali con altri utenti.
-- Se lavori su un computer condiviso, **effettua il logout** al termine della sessione.
-- Se disponibile, **attiva l’autenticazione a due fattori (2FA)**.
-
----
-
-### 🛠 Supporto
-
-Per problemi di accesso o richiesta di nuovi utenti, contatta il team tecnico ICT o apri una issue nel repository dedicato.
 
 
 ## 3.2 Pagine
@@ -80,7 +50,7 @@ Le **pagine** rappresentano i contenuti istituzionali e statici del sito (es. �
 
 ---
 
-## 3.2 🗞️ Articoli
+## 3.2  Articoli
 
 Gli **articoli** sono usati per le notizie, aggiornamenti e comunicazioni periodiche.
 
@@ -97,7 +67,7 @@ Gli **articoli** sono usati per le notizie, aggiornamenti e comunicazioni period
 
 ---
 
-## 3.3 🖼️ Media
+## 3.3  Media
 
 La libreria media raccoglie immagini, PDF e altri file caricati.
 
@@ -110,7 +80,7 @@ La libreria media raccoglie immagini, PDF e altri file caricati.
 
 ---
 
-## 3.4 🔗 Menu di navigazione
+## 3.4  Menu di navigazione
 
 I menu gestiscono la navigazione principale del sito (es. intestazione, footer).
 
@@ -121,11 +91,11 @@ I menu gestiscono la navigazione principale del sito (es. intestazione, footer).
 4. Ordina gli elementi tramite drag & drop.
 5. Salva le modifiche.
 
-> 🧭 Il menu principale dovrebbe riflettere la gerarchia logica dei contenuti.
+>  Il menu principale dovrebbe riflettere la gerarchia logica dei contenuti.
 
 ---
 
-## 3.5 📦 Widget e aree dinamiche
+## 3.5  Widget e aree dinamiche
 
 I **widget** sono componenti riutilizzabili visibili in aree predefinite (es. barra laterale, footer).
 
@@ -135,11 +105,11 @@ I **widget** sono componenti riutilizzabili visibili in aree predefinite (es. ba
 3. Personalizza titolo, contenuto e opzioni.
 4. Salva.
 
-> 🎯 I widget più comuni includono: ricerca, ultime notizie, link utili, contatti.
+> I widget più comuni includono: ricerca, ultime notizie, link utili, contatti.
 
 ---
 
-## 3.6 🧩 Blocco riutilizzabile e shortcode
+## 3.6 Blocco riutilizzabile e shortcode
 
 - **Blocchi riutilizzabili**: salvano sezioni frequenti per usarle in più pagine (es. banner, avvisi).
 - **Shortcode**: frammenti di codice testuale che generano contenuti dinamici.
