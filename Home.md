@@ -2,7 +2,7 @@
 
 Benvenuto nel manuale utente per la gestione del sito ICT basato su WordPress, sviluppato per supportare la redazione, la manutenzione tecnica e la pubblicazione dei contenuti.
 
-> 🛠 Per contribuire al manuale, consulta la sezione [Introduzione](01-Introduzione)
+> 🛠 Per contribuire al manuale, consulta la sezione [Introduzione](./01‐Introduzione)
 
 ---
 
