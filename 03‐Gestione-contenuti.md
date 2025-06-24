@@ -112,7 +112,7 @@ I **widget** sono componenti riutilizzabili visibili in aree predefinite (es. ba
 
 ---
 
-## 3.8 Gruppi di servizi
+## 3.7 Gruppi di servizi
 
 I **gruppi di servizi** rappresentano i contenitori tematici degli contenuti di tipo **servizi** (es. “Applicativi e piattaforme”, “Accesso alla rete”).
 
@@ -156,3 +156,23 @@ I **servizi** descrivono il singolo servizio informatico fornito dalla Scuola (e
 17. impostare la visibilità in home page (flag Show link in Home page)
 18. impostare la visibilità nel carousel in home (se attivo)
 19. Cliccare su **Pubblica** o **Aggiorna**.
+
+---
+
+## 3.9 Uffici
+
+Rappresenta l'articolazione degli **uffici** del servizio ICT.
+
+### Creazione/modifica
+1. Accedere al backend WordPress (`/wp-admin`).
+2. Navigare in **Gruppi servizi → Aggiungi un oggetto**.
+3. Inserire:
+   - **Titolo del gruppo**
+   - **Contenuto** (editor a blocchi Gutenberg)
+4. Impostare il **nome da visualizzare** (short name).
+5. Impostare l'email del servizio
+6. Impostare il numero di telefono del servizio
+7. Impostare la relazione con i luoghi (esempio Palazzo della Carovana)
+8. Impostare la relazione con le persone (members)
+9. impostare la visibilità in home page (flag Show link in Home page)
+10. Cliccare su **Pubblica** o **Aggiorna**.
