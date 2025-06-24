@@ -1,20 +1,20 @@
-# ⚙️ Architettura del sito
+# Architettura del sito
 
 Questa sezione descrive la struttura tecnica e funzionale del sito ICT basato su WordPress, fornendo una panoramica degli elementi principali che lo compongono. Conoscere l’architettura del sito aiuta a comprendere come navigarlo, modificarlo e mantenerlo correttamente.
 
 ---
 
-## 🔧 Tema e child theme
+## Tema e child theme
 
 Il sito utilizza un tema personalizzato basato sul modello di sito federato della Scuola Normale [Codice sorgente](https://github.com/ScuolaNormaleSuperiore/design-laboratori-wordpress-theme):
 
 - **Tema genitore**: `[nome-tema-base]` (es. Astra, GeneratePress, Kadence, ecc.)
 
-> 🔒 **Nota:** Le modifiche ai file del tema child devono essere effettuate solo da personale tecnico autorizzato e versionate tramite Git.
+> **Nota:** Le modifiche ai file del tema child devono essere effettuate solo da personale tecnico autorizzato e versionate tramite Git.
 
 ---
 
-## 🧩 Plugin principali installati
+## Plugin principali installati
 
 Il sito utilizza i seguenti plugin fondamentali (l’elenco è indicativo):
 
@@ -33,7 +33,7 @@ Il sito utilizza i seguenti plugin fondamentali (l’elenco è indicativo):
 
 ---
 
-## 🗂️ Gerarchia delle pagine e struttura dei menu
+## Gerarchia delle pagine e struttura dei menu
 
 Il sito è strutturato in sezioni principali (macroaree) organizzate secondo una gerarchia coerente. Esempio tipico:
 
@@ -44,7 +44,7 @@ I menu sono configurabili da **Aspetto → Menu** nel backend WordPress.
 
 ---
 
-## 📦 Tipi di contenuto personalizzati (CPT)
+## Tipi di contenuto personalizzati (CPT)
 
 Oltre a **pagine** e **articoli**, il sito può includere **Custom Post Types** per esigenze specifiche, ad esempio:
 
@@ -56,7 +56,7 @@ Questi CPT sono visibili nel menu di sinistra del pannello di amministrazione e 
 
 ---
 
-## 🔄 Template e componenti riutilizzabili
+## Template e componenti riutilizzabili
 
 Il tema child include:
 
@@ -64,11 +64,11 @@ Il tema child include:
 - **Block pattern o blocchi riutilizzabili** in Gutenberg, se previsti
 - **Shortcode** per richiamare contenuti dinamici (es. lista news, moduli)
 
-> 🧩 La documentazione sui template è disponibile nella sezione "[Esempi e template](./Template)".
+> La documentazione sui template è disponibile nella sezione "[Esempi e template](./Template)".
 
 ---
 
-## 🔁 Dipendenze e ambienti
+## Dipendenze e ambienti
 
 - Il sito è ospitato su: `[hosting o server interno]`
 - Versione di WordPress consigliata: `>= 6.x`
@@ -79,7 +79,7 @@ Eventuali ambienti di staging o test devono replicare fedelmente la configurazio
 
 ---
 
-## 📄 Note finali
+## Note finali
 
 Eventuali personalizzazioni significative del sito (integrazione con altri sistemi, API, hook WordPress) sono documentate nella sezione [Personalizzazioni e sviluppo](./Sviluppo).
 
