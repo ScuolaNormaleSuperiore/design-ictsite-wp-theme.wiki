@@ -2,7 +2,7 @@
 
 Benvenuto nel manuale utente per la gestione del sito ICT basato su WordPress, sviluppato per supportare la redazione, la manutenzione tecnica e la pubblicazione dei contenuti.
 
-> Per contribuire al manuale, consulta la sezione [Introduzione](./01‐Introduzione)
+> Per contribuire al manuale, consulta la sezione [Introduzione](01‐Introduzione)
 
 ---
 
@@ -14,12 +14,13 @@ Benvenuto nel manuale utente per la gestione del sito ICT basato su WordPress, s
 - Ambito di applicazione
 - Come contribuire
 
-### 2. [Architettura del sito](./02-Architettura-del-sito)
+### 2. [Architettura del sito](02-Architettura-del-sito)
 - Tema e plugin principali
 - Struttura delle pagine
 - Tipi di contenuto personalizzati
 
-### 3. [✍️ Gestione dei contenuti](./Gestione-dei-contenuti)
+### 3. [Gestione dei contenuti](./Gestione-dei-contenuti)
+- Accesso al backoffice
 - Pagine
 - Articoli
 - Media
