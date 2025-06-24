@@ -6,12 +6,9 @@ Questa sezione descrive la struttura tecnica e funzionale del sito ICT basato su
 
 ## 🔧 Tema e child theme
 
-Il sito utilizza un tema personalizzato basato su:
+Il sito utilizza un tema personalizzato basato sul modello di sito federato della Scuola Normale [Codice sorgente](https://github.com/ScuolaNormaleSuperiore/design-laboratori-wordpress-theme):
 
 - **Tema genitore**: `[nome-tema-base]` (es. Astra, GeneratePress, Kadence, ecc.)
-- **Tema child**: `ict-child` (o nome equivalente), contenente personalizzazioni specifiche.
-
-Le personalizzazioni CSS, JS e PHP sono tutte contenute nel tema child per garantire la compatibilità con gli aggiornamenti del tema principale.
 
 > 🔒 **Nota:** Le modifiche ai file del tema child devono essere effettuate solo da personale tecnico autorizzato e versionate tramite Git.
 
@@ -40,18 +37,7 @@ Il sito utilizza i seguenti plugin fondamentali (l’elenco è indicativo):
 
 Il sito è strutturato in sezioni principali (macroaree) organizzate secondo una gerarchia coerente. Esempio tipico:
 
-Home
-├── Chi siamo
-│ ├── Organizzazione
-│ └── Contatti
-├── Servizi
-│ ├── Postazioni e uffici
-│ ├── Rete e connettività
-│ └── Software e licenze
-├── Supporto
-│ ├── FAQ
-│ └── Richieste di assistenza
-└── News e aggiornamenti
+indicare la struttura
 
 
 I menu sono configurabili da **Aspetto → Menu** nel backend WordPress.
