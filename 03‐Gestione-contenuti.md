@@ -1,4 +1,4 @@
-# 3. Gestione dei contenuti
+# Gestione dei contenuti
 
 Questa sezione descrive le operazioni necessarie per creare, modificare e organizzare i contenuti del sito WordPress, inclusi pagine, articoli, media, menu e componenti dinamici. La corretta gestione dei contenuti garantisce chiarezza, coerenza e aggiornamento costante delle informazioni pubblicate.
 
@@ -16,8 +16,6 @@ Per accedere all’area di amministrazione del sito WordPress, è necessario eff
    - **Password**
 3. Clicca su **Accedi**.
 
----
-
 ### Recupero password
 
 Se hai dimenticato la password:
@@ -27,11 +25,9 @@ Se hai dimenticato la password:
 
 >  Se non ricevi l’email, controlla nella cartella spam oppure contatta il referente tecnico ICT.
 
----
-
-
 >  Gli account vengono creati dagli amministratori del sito. I ruoli possono essere modificati in base alle necessità operative.
 
+---
 
 ## 3.2 Pagine
 
