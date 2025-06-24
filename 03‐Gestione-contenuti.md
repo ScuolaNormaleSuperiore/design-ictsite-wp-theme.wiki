@@ -112,7 +112,7 @@ I **widget** sono componenti riutilizzabili visibili in aree predefinite (es. ba
 
 ---
 
-## 3.7 Gruppi di servizi
+## 3.8 Gruppi di servizi
 
 I **gruppi di servizi** rappresentano i contenitori tematici degli contenuti di tipo **servizi** (es. “Applicativi e piattaforme”, “Accesso alla rete”).
 
@@ -128,4 +128,31 @@ I **gruppi di servizi** rappresentano i contenitori tematici degli contenuti di 
 7. impostare la visibilità in home page (flag Show link in Home page)
 8. Cliccare su **Pubblica** o **Aggiorna**.
 
-> 💡 *Usa titoli coerenti, paragrafi brevi e sottotitoli chiari (H2, H3) per facilitare la lettura.*
+---
+
+## 3.8 Servizi
+
+I **servizi** descrivono il singolo servizio informatico fornito dalla Scuola (es. “U-web le mie missioni”, “VPN”).
+
+### Creazione/modifica
+1. Accedere al backend WordPress (`/wp-admin`).
+2. Navigare in **Servizi → Aggiungi un oggetto**.
+3. Inserire:
+   - **Titolo del servizio**
+   - **Contenuto** (editor a blocchi Gutenberg)
+4. Impostare la **descrizione breve** (short description visualizzata nelle pagine elenco).
+5. impostare la priorità (ordine dei gruppi nelle pagine elenco)
+6. impostare la relazione con il cluster di servizi (cluster)
+7. impostare la relazione con l'ufficio di competenza (office)
+8. impostare il titolo per l'how-to (il titolo che viene visualizzato nell'elenco how to, in genere più descrittivo)
+9. impostare la url del servizio (service link)
+10. descrivere le funzionalità (features)
+11. descrivere i requisiti (requirements, esempio 
+12. descrivere le attività di avvio (get started, esempio iscriversi al servizio)
+13. descrivere i costi (rates)
+14. impostare la relazione con altri servizi (esempio uno strumento di firma in relazione con un altro)
+15. impostare la relazione con documenti (tipicamente documentazione di supporto)
+16. impostare la relazione con categorie di personale (servizio disponibile per docenti, studenti)
+17. impostare la visibilità in home page (flag Show link in Home page)
+18. impostare la visibilità nel carousel in home (se attivo)
+19. Cliccare su **Pubblica** o **Aggiorna**.
