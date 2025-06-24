@@ -111,7 +111,7 @@ I **widget** sono componenti riutilizzabili visibili in aree predefinite (es. ba
 - **Shortcode**: frammenti di codice testuale che generano contenuti dinamici.
 
 ---
-# Gestione dei content type specifici per ICT
+# Gestione dei tipi di contenuto personalizzati 
 
 ## 3.7 Gruppi di servizi
 
