@@ -1,4 +1,4 @@
-# 📌 Introduzione
+# Introduzione
 
 ## Obiettivo del manuale
 
