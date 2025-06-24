@@ -1,10 +1,69 @@
-# ✍️ 3. Gestione dei contenuti
+# 3. Gestione dei contenuti
 
 Questa sezione descrive le operazioni necessarie per creare, modificare e organizzare i contenuti del sito WordPress, inclusi pagine, articoli, media, menu e componenti dinamici. La corretta gestione dei contenuti garantisce chiarezza, coerenza e aggiornamento costante delle informazioni pubblicate.
 
 ---
+## 3.1 Accesso e login al sito
 
-## 3.1 📝 Pagine
+Per accedere all’area di amministrazione del sito WordPress, è necessario effettuare il **login con le proprie credenziali**.
+
+###  Procedura di accesso
+
+1. Apri il browser e vai all’indirizzo:
+https://[tuo-dominio]/wp-admin
+
+
+2. Inserisci:
+   - **Nome utente o indirizzo email**
+   - **Password**
+3. Clicca su **Accedi**.
+
+> 🔒 Se abilitata, potrebbe essere richiesta una **verifica in due passaggi (2FA)**.
+
+---
+
+### 🔄 Recupero password
+
+Se hai dimenticato la password:
+1. Clicca su **“Hai perso la password?”** nella schermata di login.
+2. Inserisci il tuo indirizzo email.
+3. Riceverai un’email con un link per impostare una nuova password.
+
+> 📧 Se non ricevi l’email, controlla nella cartella spam oppure contatta il referente tecnico ICT.
+
+---
+
+### 👥 Account utente
+
+Gli account sono assegnati con un **ruolo specifico**, che determina i permessi:
+
+| Ruolo | Permessi principali |
+|-------|----------------------|
+| **Amministratore** | Controllo completo sul sito |
+| **Editore** | Modifica e pubblicazione di tutti i contenuti |
+| **Autore** | Scrittura e pubblicazione dei propri articoli |
+| **Collaboratore** | Scrittura (ma non pubblicazione) dei propri articoli |
+| **Sottoscrittore** | Solo lettura e aggiornamento del profilo |
+
+>  Gli account vengono creati dagli amministratori del sito. I ruoli possono essere modificati in base alle necessità operative.
+
+---
+
+###  Buone pratiche
+
+- Usa **password robuste**: almeno 12 caratteri con lettere, numeri e simboli.
+- Non condividere le credenziali con altri utenti.
+- Se lavori su un computer condiviso, **effettua il logout** al termine della sessione.
+- Se disponibile, **attiva l’autenticazione a due fattori (2FA)**.
+
+---
+
+### 🛠 Supporto
+
+Per problemi di accesso o richiesta di nuovi utenti, contatta il team tecnico ICT o apri una issue nel repository dedicato.
+
+
+## 3.2 Pagine
 
 Le **pagine** rappresentano i contenuti istituzionali e statici del sito (es. “Chi siamo”, “Servizi ICT”).
 
