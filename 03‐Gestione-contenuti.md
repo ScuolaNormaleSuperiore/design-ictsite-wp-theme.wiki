@@ -110,4 +110,22 @@ I **widget** sono componenti riutilizzabili visibili in aree predefinite (es. ba
 - **Blocchi riutilizzabili**: salvano sezioni frequenti per usarle in più pagine (es. banner, avvisi).
 - **Shortcode**: frammenti di codice testuale che generano contenuti dinamici.
 
-Esempio di shortcode:
+---
+
+## 3.7 Gruppi di servizi
+
+I **gruppi di servizi** rappresentano i contenitori tematici degli contenuti di tipo **servizi** (es. “Applicativi e piattaforme”, “Accesso alla rete”).
+
+### Creazione/modifica
+1. Accedere al backend WordPress (`/wp-admin`).
+2. Navigare in **Gruppi servizi → Aggiungi un oggetto**.
+3. Inserire:
+   - **Titolo del gruppo**
+   - **Contenuto** (editor a blocchi Gutenberg)
+4. Impostare la **descrizione breve** (shor description).
+5. Impostare l'icona del gruppo (copiando il codice dell'icona desiderata dal repository [Icone Bootstrap](https://icons.getbootstrap.com), es. _bi-alarm_ per l'icona Alarm)
+6. impostare la priorità (ordine dei gruppi nelle pagine elenco)
+7. impostare la visibilità in home page (flag Show link in Home page)
+8. Cliccare su **Pubblica** o **Aggiorna**.
+
+> 💡 *Usa titoli coerenti, paragrafi brevi e sottotitoli chiari (H2, H3) per facilitare la lettura.*
