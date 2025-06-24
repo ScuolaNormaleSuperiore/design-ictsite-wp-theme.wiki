@@ -14,7 +14,7 @@ Benvenuto nel manuale utente per la gestione del sito ICT basato su WordPress, s
 - Ambito di applicazione
 - Come contribuire
 
-### 2. [⚙️ Architettura del sito](./Architettura-del-sito)
+### 2. [⚙️ Architettura del sito](./02-Architettura-del-sito)
 - Tema e plugin principali
 - Struttura delle pagine
 - Tipi di contenuto personalizzati
