@@ -1,4 +1,4 @@
-# Gestione dei contenuti
+# Gestione dei contenuti 
 
 Questa sezione descrive le operazioni necessarie per creare, modificare e organizzare i contenuti del sito WordPress, inclusi pagine, articoli, media, menu e componenti dinamici. La corretta gestione dei contenuti garantisce chiarezza, coerenza e aggiornamento costante delle informazioni pubblicate.
 
@@ -111,6 +111,7 @@ I **widget** sono componenti riutilizzabili visibili in aree predefinite (es. ba
 - **Shortcode**: frammenti di codice testuale che generano contenuti dinamici.
 
 ---
+# Gestione dei content type specifici per ICT
 
 ## 3.7 Gruppi di servizi
 
