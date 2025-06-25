@@ -27,6 +27,10 @@ Benvenuto nel manuale utente per la gestione del sito ICT basato su WordPress, s
 - Menu di navigazione
 - Widget e aree dinamiche
 
+### 4. [Gestione dei tipi di contentuto personalizzati](./Gestione-dei-contenuti)
+- Gruppi di servizi
+- Servizi
+
 ### 4. [Gestione degli utenti](./Gestione-utenti)
 - Ruoli e permessi
 - Creazione e modifica utenti
