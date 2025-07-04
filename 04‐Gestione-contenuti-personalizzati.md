@@ -107,3 +107,19 @@ Il contenuto di tipo **FAQ** consente di gestire una knowledge base contente un 
 4. Impostare la relazione con uno o più servizi (service)
 5. Selezionare l'argomento
 6. Cliccare su **Pubblica** o **Aggiorna**.
+
+---
+
+## 4.6 ALLEGATI
+
+Il contenuto di tipo **ALLEGATI** consente di gestire la documentazione da pubblicare sul sito ICT. E' possibile creare un oggetto di tipo allegato caricando un documento o inserendo un link a materiale disponibile online. La documentazione sarà poi disponibile nella sezione **documentazione** delle pagine dei singoli servizi (nei quali è impostata la relazione con allegati) e in una pagina riepilogativa che contiene tutta la documentazione.  
+
+### Creazione/modifica
+1. Accedere al backend WordPress (`/wp-admin`).
+2. Navigare in **ALLEGATI → Aggiungi un oggetto**.
+3. Inserire nell'editor a blocchi Gutenberg:
+   - **Titolo** (il nome che poi viene visualizzato nelle pagine del sito)
+   - **Contenuto** (testo descrittivo del documento)
+4. Impostare il link (nel caso di documentazione disponibile online)
+5. Caricare l'allegato (file) 
+6. Cliccare su **Pubblica** o **Aggiorna**.
