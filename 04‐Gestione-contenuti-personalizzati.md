@@ -118,8 +118,9 @@ Il contenuto di tipo **ALLEGATI** consente di gestire la documentazione da pubbl
 1. Accedere al backend WordPress (`/wp-admin`).
 2. Navigare in **ALLEGATI → Aggiungi un oggetto**.
 3. Inserire nell'editor a blocchi Gutenberg:
-   - **Titolo** (il nome che poi viene visualizzato nelle pagine del sito)
-   - **Contenuto** (testo descrittivo del documento)
-4. Impostare il link (nel caso di documentazione disponibile online)
-5. Caricare l'allegato (file) 
+   - **Titolo** (il nome che poi viene visualizzato nelle pagine del servizio)
+   - **Contenuto** (testo descrittivo del documento visualizzato nella pagina generale dei documenti)
+4. Modalità di accesso all'allegato
+   - **link** inserire la url della documentazione online
+   - **allegato** effettuare l'upload della documentazione
 6. Cliccare su **Pubblica** o **Aggiorna**.
