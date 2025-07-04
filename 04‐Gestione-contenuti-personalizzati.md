@@ -35,8 +35,8 @@ I **servizi** descrivono il singolo servizio informatico fornito dalla Scuola (e
 5. impostare la priorità (ordine dei gruppi nelle pagine elenco)
 6. impostare la relazione con il cluster di servizi (cluster)
 7. impostare la relazione con l'ufficio di competenza (office)
-8. impostare il titolo per l'how-to (il titolo che viene visualizzato nell'elenco how to, in genere più descrittivo)
-9. impostare la url del servizio (service link)
+8. impostare il titolo per l'how-to (se compilato genera una sottovoce della voce di menù 'Come fare per' con label corrispondente al testo inserito e link al servizio)
+9. impostare la url di accesso del servizio/piattaforma (service link)
 10. descrivere le funzionalità (features)
 11. descrivere i requisiti (requirements, esempio 
 12. descrivere le attività di avvio (get started, esempio iscriversi al servizio)
