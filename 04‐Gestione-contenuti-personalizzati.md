@@ -67,3 +67,43 @@ Rappresenta l'articolazione degli **uffici** del servizio ICT.
 8. Impostare la relazione con le persone (members)
 9. impostare la visibilità in home page (flag Show link in Home page)
 10. Cliccare su **Pubblica** o **Aggiorna**.
+
+---
+
+## 4.4 Persone
+
+Il contenuto di tipo **persona** consente di gestire la scheda personale dei componenti del gruppo ICT. L'elenco è visualizzato nella pagina **chi siamo** del servizio ICT dalla quale è possibile accedere ad una scheda di dettaglio (se impostata lo specifico campo).
+
+### Creazione/modifica
+1. Accedere al backend WordPress (`/wp-admin`).
+2. Navigare in **Persone → Aggiungi un oggetto**.
+3. Inserire nell'editor a blocchi Gutenberg:
+   - **Nome e cognome**
+   - **Contenuto** (una breve bio)
+4. Impostare il **nome da visualizzare** (Name)
+5. Impostare il **cognome da visualizzare** (surname)
+6. Impostare il **titolo** (honorific, stringa).
+7. Impostare l'email della persona
+8. Impostare il numero di telefono della persona
+7. Impostare il sito web della persona (website)
+8. Caricare un eventuale allegato (es. cv)
+9. Selezionare il tipo di visibilità della scheda e quindi cosa succede quando si clicca sul nome di una persona specifica nella pagina chi siamo (campo detail link -> detail page: viene visualizzata la scheda; attachment: viene visualizzato l'allegato; website: si va alla url specificata; no link: il nome non è cliccabile)
+10. Selezionare la categoria di appartenenza
+11. Selezione il ruolo di appartenenza (Ruolo di persona) 
+12. Cliccare su **Pubblica** o **Aggiorna**.
+
+---
+
+## 4.5 FAQ
+
+Il contenuto di tipo **FAQ** consente di gestire una knowledge base contente un set di domande e risposte organizzate per argomenti. In fase di creazione della FAQ è possibile impostare una relazione con oggetti di tipo **Servizio** in modo da visualizzare la specifica domanda nella pagina del servizio.
+
+### Creazione/modifica
+1. Accedere al backend WordPress (`/wp-admin`).
+2. Navigare in **FAQ → Aggiungi un oggetto**.
+3. Inserire nell'editor a blocchi Gutenberg:
+   - **Titolo** (la domanda)
+   - **Contenuto** (la risposta)
+4. Impostare la relazione con uno o più servizi (service)
+5. Selezionare l'argomento
+6. Cliccare su **Pubblica** o **Aggiorna**.
