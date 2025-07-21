@@ -94,7 +94,7 @@ Il contenuto di tipo **persona** consente di gestire la scheda personale dei com
 
 ---
 
-## 4.5 FAQ
+## 4.5 Faq
 
 Il contenuto di tipo **FAQ** consente di gestire una knowledge base contente un set di domande e risposte organizzate per argomenti. In fase di creazione della FAQ è possibile impostare una relazione con oggetti di tipo **Servizio** in modo da visualizzare la specifica domanda nella pagina del servizio.
 
@@ -110,7 +110,7 @@ Il contenuto di tipo **FAQ** consente di gestire una knowledge base contente un 
 
 ---
 
-## 4.6 ALLEGATI
+## 4.6 Allegati
 
 Il contenuto di tipo **ALLEGATI** consente di gestire la documentazione da pubblicare sul sito ICT. E' possibile creare un oggetto di tipo allegato caricando un documento o inserendo un link a materiale disponibile online. La documentazione sarà poi disponibile nella sezione **documentazione** delle pagine dei singoli servizi (nei quali è impostata la relazione con allegati) e in una pagina riepilogativa che contiene tutta la documentazione.  
 
