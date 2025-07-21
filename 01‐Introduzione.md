@@ -17,7 +17,7 @@ Il manuale è rivolto a:
 
 Il manuale copre tutte le attività connesse alla gestione ordinaria e straordinaria del sito ICT, incluse:
 
-- Gestione dei contenuti (pagine, articoli, media)
+- Gestione dei contenuti (pagine, articoli, media, contenuti personalizzati)
 - Struttura del sito e dei menù
 - Utilizzo dei plugin installati
 - Gestione utenti e ruoli
