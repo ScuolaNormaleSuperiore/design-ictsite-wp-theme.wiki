@@ -25,7 +25,7 @@ I **gruppi di servizi** rappresentano i contenitori tematici degli contenuti di 
 
 I **servizi** descrivono il singolo servizio informatico fornito dalla Scuola (es. “U-web le mie missioni”, “VPN”).
 
-** Creazione/modifica**
+**Creazione/modifica**
 1. Accedere al backend WordPress (`/wp-admin`).
 2. Navigare in **Servizi → Aggiungi un oggetto**.
 3. Inserire:
@@ -54,7 +54,7 @@ I **servizi** descrivono il singolo servizio informatico fornito dalla Scuola (e
 
 Rappresenta l'articolazione degli **uffici** del servizio ICT.
 
-** Creazione/modifica**
+**Creazione/modifica**
 1. Accedere al backend WordPress (`/wp-admin`).
 2. Navigare in **Gruppi servizi → Aggiungi un oggetto**.
 3. Inserire:
@@ -74,7 +74,7 @@ Rappresenta l'articolazione degli **uffici** del servizio ICT.
 
 Il contenuto di tipo **persona** consente di gestire la scheda personale dei componenti del gruppo ICT. L'elenco è visualizzato nella pagina **chi siamo** del servizio ICT dalla quale è possibile accedere ad una scheda di dettaglio (se impostata lo specifico campo).
 
-** Creazione/modifica**
+**Creazione/modifica**
 1. Accedere al backend WordPress (`/wp-admin`).
 2. Navigare in **Persone → Aggiungi un oggetto**.
 3. Inserire nell'editor a blocchi Gutenberg:
@@ -98,7 +98,7 @@ Il contenuto di tipo **persona** consente di gestire la scheda personale dei com
 
 Il contenuto di tipo **FAQ** consente di gestire una knowledge base contente un set di domande e risposte organizzate per argomenti. In fase di creazione della FAQ è possibile impostare una relazione con oggetti di tipo **Servizio** in modo da visualizzare la specifica domanda nella pagina del servizio.
 
-** Creazione/modifica**
+**Creazione/modifica**
 1. Accedere al backend WordPress (`/wp-admin`).
 2. Navigare in **FAQ → Aggiungi un oggetto**.
 3. Inserire nell'editor a blocchi Gutenberg:
@@ -114,7 +114,7 @@ Il contenuto di tipo **FAQ** consente di gestire una knowledge base contente un 
 
 Il contenuto di tipo **ALLEGATI** consente di gestire la documentazione da pubblicare sul sito ICT. E' possibile creare un oggetto di tipo allegato caricando un documento o inserendo un link a materiale disponibile online. La documentazione sarà poi disponibile nella sezione **documentazione** delle pagine dei singoli servizi (nei quali è impostata la relazione con allegati) e in una pagina riepilogativa che contiene tutta la documentazione.  
 
-** Creazione/modifica**
+**Creazione/modifica**
 1. Accedere al backend WordPress (`/wp-admin`).
 2. Navigare in **ALLEGATI → Aggiungi un oggetto**.
 3. Inserire nell'editor a blocchi Gutenberg:
@@ -131,7 +131,7 @@ Il contenuto di tipo **ALLEGATI** consente di gestire la documentazione da pubbl
 
 Il contenuto di tipo **ALLEGATI** consente di gestire la documentazione da pubblicare sul sito ICT. E' possibile creare un oggetto di tipo allegato caricando un documento o inserendo un link a materiale disponibile online. La documentazione sarà poi disponibile nella sezione **documentazione** delle pagine dei singoli servizi (nei quali è impostata la relazione con allegati) e in una pagina riepilogativa che contiene tutta la documentazione.  
 
-** Creazione/modifica**
+**Creazione/modifica**
 1. Accedere al backend WordPress (`/wp-admin`).
 2. Navigare in **ALLEGATI → Aggiungi un oggetto**.
 3. Inserire nell'editor a blocchi Gutenberg:
@@ -148,7 +148,7 @@ Il contenuto di tipo **ALLEGATI** consente di gestire la documentazione da pubbl
 
 Il contenuto di tipo **ALLEGATI** consente di gestire la documentazione da pubblicare sul sito ICT. E' possibile creare un oggetto di tipo allegato caricando un documento o inserendo un link a materiale disponibile online. La documentazione sarà poi disponibile nella sezione **documentazione** delle pagine dei singoli servizi (nei quali è impostata la relazione con allegati) e in una pagina riepilogativa che contiene tutta la documentazione.  
 
-** Creazione/modifica**
+**Creazione/modifica**
 1. Accedere al backend WordPress (`/wp-admin`).
 2. Navigare in **ALLEGATI → Aggiungi un oggetto**.
 3. Inserire nell'editor a blocchi Gutenberg:
@@ -165,7 +165,7 @@ Il contenuto di tipo **ALLEGATI** consente di gestire la documentazione da pubbl
 
 Il contenuto di tipo **ALLEGATI** consente di gestire la documentazione da pubblicare sul sito ICT. E' possibile creare un oggetto di tipo allegato caricando un documento o inserendo un link a materiale disponibile online. La documentazione sarà poi disponibile nella sezione **documentazione** delle pagine dei singoli servizi (nei quali è impostata la relazione con allegati) e in una pagina riepilogativa che contiene tutta la documentazione.  
 
-** Creazione/modifica**
+**Creazione/modifica**
 1. Accedere al backend WordPress (`/wp-admin`).
 2. Navigare in **ALLEGATI → Aggiungi un oggetto**.
 3. Inserire nell'editor a blocchi Gutenberg:
@@ -182,7 +182,7 @@ Il contenuto di tipo **ALLEGATI** consente di gestire la documentazione da pubbl
 
 Il contenuto di tipo **ALLEGATI** consente di gestire la documentazione da pubblicare sul sito ICT. E' possibile creare un oggetto di tipo allegato caricando un documento o inserendo un link a materiale disponibile online. La documentazione sarà poi disponibile nella sezione **documentazione** delle pagine dei singoli servizi (nei quali è impostata la relazione con allegati) e in una pagina riepilogativa che contiene tutta la documentazione.  
 
-** Creazione/modifica**
+**Creazione/modifica**
 1. Accedere al backend WordPress (`/wp-admin`).
 2. Navigare in **ALLEGATI → Aggiungi un oggetto**.
 3. Inserire nell'editor a blocchi Gutenberg:
@@ -199,7 +199,7 @@ Il contenuto di tipo **ALLEGATI** consente di gestire la documentazione da pubbl
 
 Il contenuto di tipo **ALLEGATI** consente di gestire la documentazione da pubblicare sul sito ICT. E' possibile creare un oggetto di tipo allegato caricando un documento o inserendo un link a materiale disponibile online. La documentazione sarà poi disponibile nella sezione **documentazione** delle pagine dei singoli servizi (nei quali è impostata la relazione con allegati) e in una pagina riepilogativa che contiene tutta la documentazione.  
 
-** Creazione/modifica**
+**Creazione/modifica**
 1. Accedere al backend WordPress (`/wp-admin`).
 2. Navigare in **ALLEGATI → Aggiungi un oggetto**.
 3. Inserire nell'editor a blocchi Gutenberg:
@@ -216,7 +216,7 @@ Il contenuto di tipo **ALLEGATI** consente di gestire la documentazione da pubbl
 
 Il contenuto di tipo **ALLEGATI** consente di gestire la documentazione da pubblicare sul sito ICT. E' possibile creare un oggetto di tipo allegato caricando un documento o inserendo un link a materiale disponibile online. La documentazione sarà poi disponibile nella sezione **documentazione** delle pagine dei singoli servizi (nei quali è impostata la relazione con allegati) e in una pagina riepilogativa che contiene tutta la documentazione.  
 
-** Creazione/modifica**
+**Creazione/modifica**
 1. Accedere al backend WordPress (`/wp-admin`).
 2. Navigare in **ALLEGATI → Aggiungi un oggetto**.
 3. Inserire nell'editor a blocchi Gutenberg:
