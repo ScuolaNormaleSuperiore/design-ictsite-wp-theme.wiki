@@ -210,11 +210,10 @@ Gli eventi possono essere **filtrati per categoria** e visualizzati in forma **c
    - **website** url di un sito di riferimento per l'evento
    - **attachment** eventuale allegato (es. locandina) per l'evento
    - **detail link** modalità di gestione del link sulla scheda evento
-   -- **Attachment** cliccando sull'evento si scarica il file allegato
-   -- **Website** cliccando sull'evento si accede alla url caricata in website
-   -- **Nolink** il link sull'evento è disattivato
+     - **Attachment** cliccando sull'evento si scarica il file allegato
+     - **Website** cliccando sull'evento si accede alla url caricata in website
+     - **Nolink** il link sull'evento è disattivato
    - **Video** url per creare un box video con gestione coookie da visualizzare nella pagina di dettaglio del progetto
-   - **Show in carousel** attiva la visualizzazione nel carousel in home page (se attivo)
    - **Show in carousel** attiva la visualizzazione nel carousel in home page (se attivo)
    - **Show in home** attiva la visualizzazione nelle sezioni specifiche in home page
    - **Related items** imposta la relazione con oggetti di tipo pagine, articoli, eventi
@@ -226,18 +225,35 @@ Gli eventi possono essere **filtrati per categoria** e visualizzati in forma **c
 
 ## 4.10 Notizie
 
-Il contenuto di tipo **ALLEGATI** consente di gestire la documentazione da pubblicare sul sito ICT. E' possibile creare un oggetto di tipo allegato caricando un documento o inserendo un link a materiale disponibile online. La documentazione sarà poi disponibile nella sezione **documentazione** delle pagine dei singoli servizi (nei quali è impostata la relazione con allegati) e in una pagina riepilogativa che contiene tutta la documentazione.  
+Il content type **Notizie** è utilizzato per pubblicare aggiornamenti, comunicazioni e informazioni di interesse relative alle attività dell’Ateneo o del settore ICT.
+
+Le notizie possono essere **classificate per categoria** (es. avvisi, aggiornamenti tecnici, novità di servizio) e visualizzate:
+- In ordine cronologico
+- In homepage (per quelle evidenziate)
+- In archivi tematici o per mese 
 
 **Creazione/modifica**
 1. Accedere al backend WordPress (`/wp-admin`).
-2. Navigare in **ALLEGATI → Aggiungi un oggetto**.
+2. Navigare in **NEWS → Aggiungi un oggetto**.
 3. Inserire nell'editor a blocchi Gutenberg:
-   - **Titolo** (il nome che poi viene visualizzato nelle pagine del servizio)
-   - **Contenuto** (testo descrittivo del documento visualizzato nella pagina generale dei documenti)
-4. Modalità di accesso all'allegato
-   - **link** inserire la url della documentazione online
-   - **allegato** effettuare l'upload della documentazione
-6. Cliccare su **Pubblica** o **Aggiorna**.
+   - **Titolo** il nome che poi viene visualizzato nelle pagine delle news
+   - **Contenuto** testo descrittivo del progetto visualizzato nella scheda news
+4. Nella sezione *news fields*
+   - **Short description** l'abstract visualizzato nella card news in home o in elenco
+   - **website** url di un sito di riferimento per la news
+   - **attachment** eventuale allegato (es. locandina) per la news
+   - **detail link** modalità di gestione del link sulla scheda news
+     - **Attachment** cliccando sulla news si scarica il file allegato
+     - **Website** cliccando sulla news si accede alla url caricata in website
+     - **Nolink** il link sulla news è disattivato
+   - **Video** url per creare un box video con gestione coookie da visualizzare nella pagina di dettaglio del progetto
+   - **Show in carousel** attiva la visualizzazione nel carousel in home page (se attivo)
+   - **Show in home** attiva la visualizzazione nelle sezioni specifiche in home page
+   - **Related items** imposta la relazione con oggetti di tipo pagine, articoli, eventi
+   - **Related office** imposta la relazione con oggetti di tipo ufficio
+5. Impostare immagine in evidenza nella barra di wordpress
+6. Selezionare la categoria di appartenenza nella barra di wordpress
+7. Cliccare su **Pubblica** o **Aggiorna**.
 
 ---
 
