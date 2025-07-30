@@ -4,37 +4,39 @@ Da qui è possibile gestire in modo centralizzato tutti gli elementi dinamici e 
 
 ---
 
-## ⚙️ 1. Opzioni base
+## 1. Opzioni base
 
 Questa sezione consente di configurare i parametri generali della homepage:
 
-- Titolo e sottotitolo del sito
-- Descrizione breve (visibile nei metadati o nei blocchi introduttivi)
-- Visualizzazione breadcrumb (se supportata dal tema)
-- Attivazione/disattivazione homepage come pagina statica
+- Titolo e sottotitolo (tagline) del sito
+- Nome ed indirizzo del network (link visibile nella parte alta dell'header, a sinistra)
+- Logo (caricamento immagini, opzioni di visualizzazione in header e footer)
 
 ---
 
-## 🚨 2. Avvisi in homepage
+## 2. Avvisi in homepage
 
 Permette di gestire eventuali **messaggi di avviso o notifiche urgenti**, visibili in evidenza nella parte superiore della pagina:
 
 - Testo libero (es. "Servizio VPN non disponibile il 15/08")
 - Colore e stile (info, avviso, emergenza)
-- Data di scadenza automatica
-- Possibilità di nascondere temporaneamente l'avviso
+- Link (collegamento ad una url di approfondimento)
 
 ---
 
-## 📚 3. Sezioni della homepage
+## 3. Sezioni della homepage
 
 Controlla l’**attivazione e l’ordine** delle sezioni visibili nella homepage:
 
 - Notizie recenti
+- Lista dei cluster di servizio
 - Eventi in evidenza
 - Servizi ICT in primo piano
 - Banner promozionali
 - Sponsor
+- Articoli
+- Hero
+- Progetti
 
 Ogni sezione può essere:
 - Attivata/disattivata con un toggle
@@ -42,7 +44,7 @@ Ogni sezione può essere:
 
 ---
 
-## 🧱 4. Layout della homepage
+## 4. Layout della homepage
 
 Configurazioni relative all’impaginazione e struttura visiva:
 
