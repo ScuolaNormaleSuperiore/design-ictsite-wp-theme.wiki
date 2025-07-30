@@ -43,36 +43,25 @@ I menu sono configurabili da **Aspetto → Menu** nel backend WordPress.
 
 Oltre a **pagine** e **articoli**, il sito include **Custom Post Types** per la gestione dei contenuti specifici dei servizi IT:
 
-| Tipo | Descrizione |
-|--------|----------|
-| **Gruppi di servizi** | Raccoglitore di elementi di tipo servizio (es. Account e autenticazione) |
-| **Servizi** | La scheda del singolo servizio (es. Account istituzionale) |
-| **Uffici** | La scheda descrittiva della singola struttura (correlata con persone e progetti) |
-| **Persone** | La scheda persona |
-| **Progetti** | La scheda dei progetti (correlata con uffici) |
-| **Eventi** | La scheda eventi |
-| **Notizie** | La scheda notizie |
-| **Luoghi** | La scheda descrittiva dei luoghi |
-| **Allegati** | gestione dei documenti (allegati o link) scaricabili per manualistica o documentazione |
-| **Banner** | banner per la promozione di eventi/attività in home page |
-| **Sponsor** | Link e logo di sponsor o istituzioni da visualizzare in home page |
-| **Faq** | per la gestione delle domande frequenti |
+| **Tipo di contenuto** | **Descrizione** |
+|------------------------|------------------|
+| **Gruppi di servizi**  | Contenitore di più servizi appartenenti a una stessa area tematica (es. *Account e autenticazione*). |
+| **Servizi**            | Scheda descrittiva del singolo servizio (es. *Account istituzionale*), con contenuti e collegamenti utili. |
+| **Uffici**             | Scheda della struttura organizzativa, correlata con persone e progetti. |
+| **Persone**            | Scheda individuale associata a ruoli, strutture, progetti. |
+| **Progetti**           | Scheda dei progetti attivi o conclusi, collegati agli uffici. |
+| **Eventi**             | Scheda evento, con data, luogo e descrizione. |
+| **Notizie**            | Scheda per la pubblicazione di aggiornamenti e comunicazioni. |
+| **Luoghi**             | Scheda descrittiva di ambienti fisici (aule, laboratori, sedi, ecc.). |
+| **Allegati**           | Gestione di documenti o link scaricabili (manuali, moduli, documentazione). |
+| **Banner**             | Immagini promozionali per eventi o attività in evidenza nella home page. |
+| **Sponsor**            | Logo e link a sponsor o enti partner da mostrare nella home page. |
+| **FAQ**                | Gestione delle domande frequenti organizzate per categoria. |
+
 
 Questi CPT sono visibili nel menu di sinistra del pannello di amministrazione e possono avere template personalizzati associati.
 
 Alle pagine standard è stata aggiunta la possibilità di creare una relazione con altri oggetti (visualizzati dopo il contenuto come schede)
-
----
-
-## Template e componenti riutilizzabili
-
-Il tema child include:
-
-- **Template di pagina personalizzati** (es. "Pagina Servizio", "Pagina Contatto")
-- **Block pattern o blocchi riutilizzabili** in Gutenberg, se previsti
-- **Shortcode** per richiamare contenuti dinamici (es. lista news, moduli)
-
-> La documentazione sui template è disponibile nella sezione "[Esempi e template](./Template)".
 
 ---
 
