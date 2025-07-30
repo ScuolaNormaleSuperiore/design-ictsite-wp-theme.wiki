@@ -124,3 +124,105 @@ Il contenuto di tipo **ALLEGATI** consente di gestire la documentazione da pubbl
    - **link** inserire la url della documentazione online
    - **allegato** effettuare l'upload della documentazione
 6. Cliccare su **Pubblica** o **Aggiorna**.
+
+---
+
+## 4.7 Persone
+
+Il contenuto di tipo **ALLEGATI** consente di gestire la documentazione da pubblicare sul sito ICT. E' possibile creare un oggetto di tipo allegato caricando un documento o inserendo un link a materiale disponibile online. La documentazione sarà poi disponibile nella sezione **documentazione** delle pagine dei singoli servizi (nei quali è impostata la relazione con allegati) e in una pagina riepilogativa che contiene tutta la documentazione.  
+
+### Creazione/modifica
+1. Accedere al backend WordPress (`/wp-admin`).
+2. Navigare in **ALLEGATI → Aggiungi un oggetto**.
+3. Inserire nell'editor a blocchi Gutenberg:
+   - **Titolo** (il nome che poi viene visualizzato nelle pagine del servizio)
+   - **Contenuto** (testo descrittivo del documento visualizzato nella pagina generale dei documenti)
+4. Modalità di accesso all'allegato
+   - **link** inserire la url della documentazione online
+   - **allegato** effettuare l'upload della documentazione
+6. Cliccare su **Pubblica** o **Aggiorna**.
+
+---
+
+## 4.8 Progetti
+
+Il contenuto di tipo **ALLEGATI** consente di gestire la documentazione da pubblicare sul sito ICT. E' possibile creare un oggetto di tipo allegato caricando un documento o inserendo un link a materiale disponibile online. La documentazione sarà poi disponibile nella sezione **documentazione** delle pagine dei singoli servizi (nei quali è impostata la relazione con allegati) e in una pagina riepilogativa che contiene tutta la documentazione.  
+
+### Creazione/modifica
+1. Accedere al backend WordPress (`/wp-admin`).
+2. Navigare in **ALLEGATI → Aggiungi un oggetto**.
+3. Inserire nell'editor a blocchi Gutenberg:
+   - **Titolo** (il nome che poi viene visualizzato nelle pagine del servizio)
+   - **Contenuto** (testo descrittivo del documento visualizzato nella pagina generale dei documenti)
+4. Modalità di accesso all'allegato
+   - **link** inserire la url della documentazione online
+   - **allegato** effettuare l'upload della documentazione
+6. Cliccare su **Pubblica** o **Aggiorna**.
+
+---
+
+## 4.9 Eventi
+
+Il contenuto di tipo **ALLEGATI** consente di gestire la documentazione da pubblicare sul sito ICT. E' possibile creare un oggetto di tipo allegato caricando un documento o inserendo un link a materiale disponibile online. La documentazione sarà poi disponibile nella sezione **documentazione** delle pagine dei singoli servizi (nei quali è impostata la relazione con allegati) e in una pagina riepilogativa che contiene tutta la documentazione.  
+
+### Creazione/modifica
+1. Accedere al backend WordPress (`/wp-admin`).
+2. Navigare in **ALLEGATI → Aggiungi un oggetto**.
+3. Inserire nell'editor a blocchi Gutenberg:
+   - **Titolo** (il nome che poi viene visualizzato nelle pagine del servizio)
+   - **Contenuto** (testo descrittivo del documento visualizzato nella pagina generale dei documenti)
+4. Modalità di accesso all'allegato
+   - **link** inserire la url della documentazione online
+   - **allegato** effettuare l'upload della documentazione
+6. Cliccare su **Pubblica** o **Aggiorna**.
+
+---
+
+## 4.10 Notizie
+
+Il contenuto di tipo **ALLEGATI** consente di gestire la documentazione da pubblicare sul sito ICT. E' possibile creare un oggetto di tipo allegato caricando un documento o inserendo un link a materiale disponibile online. La documentazione sarà poi disponibile nella sezione **documentazione** delle pagine dei singoli servizi (nei quali è impostata la relazione con allegati) e in una pagina riepilogativa che contiene tutta la documentazione.  
+
+### Creazione/modifica
+1. Accedere al backend WordPress (`/wp-admin`).
+2. Navigare in **ALLEGATI → Aggiungi un oggetto**.
+3. Inserire nell'editor a blocchi Gutenberg:
+   - **Titolo** (il nome che poi viene visualizzato nelle pagine del servizio)
+   - **Contenuto** (testo descrittivo del documento visualizzato nella pagina generale dei documenti)
+4. Modalità di accesso all'allegato
+   - **link** inserire la url della documentazione online
+   - **allegato** effettuare l'upload della documentazione
+6. Cliccare su **Pubblica** o **Aggiorna**.
+
+---
+
+## 4.11 Banner
+
+Il contenuto di tipo **ALLEGATI** consente di gestire la documentazione da pubblicare sul sito ICT. E' possibile creare un oggetto di tipo allegato caricando un documento o inserendo un link a materiale disponibile online. La documentazione sarà poi disponibile nella sezione **documentazione** delle pagine dei singoli servizi (nei quali è impostata la relazione con allegati) e in una pagina riepilogativa che contiene tutta la documentazione.  
+
+### Creazione/modifica
+1. Accedere al backend WordPress (`/wp-admin`).
+2. Navigare in **ALLEGATI → Aggiungi un oggetto**.
+3. Inserire nell'editor a blocchi Gutenberg:
+   - **Titolo** (il nome che poi viene visualizzato nelle pagine del servizio)
+   - **Contenuto** (testo descrittivo del documento visualizzato nella pagina generale dei documenti)
+4. Modalità di accesso all'allegato
+   - **link** inserire la url della documentazione online
+   - **allegato** effettuare l'upload della documentazione
+6. Cliccare su **Pubblica** o **Aggiorna**.
+
+---
+
+## 4.12 Sponsor
+
+Il contenuto di tipo **ALLEGATI** consente di gestire la documentazione da pubblicare sul sito ICT. E' possibile creare un oggetto di tipo allegato caricando un documento o inserendo un link a materiale disponibile online. La documentazione sarà poi disponibile nella sezione **documentazione** delle pagine dei singoli servizi (nei quali è impostata la relazione con allegati) e in una pagina riepilogativa che contiene tutta la documentazione.  
+
+### Creazione/modifica
+1. Accedere al backend WordPress (`/wp-admin`).
+2. Navigare in **ALLEGATI → Aggiungi un oggetto**.
+3. Inserire nell'editor a blocchi Gutenberg:
+   - **Titolo** (il nome che poi viene visualizzato nelle pagine del servizio)
+   - **Contenuto** (testo descrittivo del documento visualizzato nella pagina generale dei documenti)
+4. Modalità di accesso all'allegato
+   - **link** inserire la url della documentazione online
+   - **allegato** effettuare l'upload della documentazione
+6. Cliccare su **Pubblica** o **Aggiorna**.
