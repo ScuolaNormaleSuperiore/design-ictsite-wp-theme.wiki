@@ -35,22 +35,32 @@ Il sito utilizza i seguenti plugin fondamentali (l’elenco è indicativo):
 
 Il sito è strutturato in sezioni principali (macroaree) organizzate secondo una gerarchia coerente. 
 
-- Gruppi di servizio
--- Servizi
-
 I menu sono configurabili da **Aspetto → Menu** nel backend WordPress.
 
 ---
 
 ## Tipi di contenuto personalizzati (CPT)
 
-Oltre a **pagine** e **articoli**, il sito può includere **Custom Post Types** per esigenze specifiche, ad esempio:
+Oltre a **pagine** e **articoli**, il sito include **Custom Post Types** per la gestione dei contenuti specifici dei servizi IT:
 
-- `faq` → per domande frequenti
-- `servizi` → schede servizio ICT
-- `moduli` → documenti scaricabili
+| Tipo | Descrizione |
+|--------|----------|
+| **Gruppi di servizi** | Raccoglitore di elementi di tipo servizio (es. Account e autenticazione) |
+| **Servizi** | La scheda del singolo servizio (es. Account istituzionale) |
+| **Uffici** | La scheda descrittiva della singola struttura (correlata con persone e progetti) |
+| **Persone** | La scheda persona |
+| **Progetti** | La scheda dei progetti (correlata con uffici) |
+| **Eventi** | La scheda eventi |
+| **Notizie** | La scheda notizie |
+| **Luoghi** | La scheda descrittiva dei luoghi |
+| **Allegati** | gestione dei documenti (allegati o link) scaricabili per manualistica o documentazione |
+| **Banner** | banner per la promozione di eventi/attività in home page |
+| **Sponsor** | Link e logo di sponsor o istituzioni da visualizzare in home page |
+| **Faq** | per la gestione delle domande frequenti |
 
 Questi CPT sono visibili nel menu di sinistra del pannello di amministrazione e possono avere template personalizzati associati.
+
+Alle pagine standard è stata aggiunta la possibilità di creare una relazione con altri oggetti (visualizzati dopo il contenuto come schede)
 
 ---
 
