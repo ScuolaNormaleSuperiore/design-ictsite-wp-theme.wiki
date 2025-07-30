@@ -129,8 +129,6 @@ Il contenuto di tipo **ALLEGATI** consente di gestire la documentazione da pubbl
 
 ## 4.7 Persone
 
-## 👤 Persone
-
 Il content type **Persone** rappresenta le schede individuali del personale dei servizi IT. Ogni scheda può includere informazioni come nome, ruolo, struttura di afferenza, contatti, biografia e collegamenti a progetti o incarichi. Le schede possono essere collegate a Uffici e Progetti per facilitare la navigazione e l’organizzazione dei contenuti.
  
 **Creazione/modifica**
@@ -140,21 +138,22 @@ Il content type **Persone** rappresenta le schede individuali del personale dei 
    - **Titolo** (il nome che poi viene visualizzato nella scheda persona)
    - **Contenuto** (la biografia breve)
 4. Nella sezione person fields 
-   - **Name** nome
-   - **Surname** cognome
+   - **Name** (nome)
+   - **Surname** (cognome)
    - **Honorific** (il titolo)
    - **Email** (indirizzo email)
    - **Telephone** (numero di telefono)
    - **Website** (url di un sito web)
    - **Attachment** (caricamento di un allegato, es. per CV)
-5. Seleziona la modalità di accesso alla pagina persona (detail link)
+5. Seleziona la **modalità di accesso alla pagina persona** (detail link)
    - **Detail page** cliccando sul nome della persona si accede alla scheda di dettaglio locale al sito
    - **Attachment** cliccando sul nome della persona si scarica il file allegato
    - **Website** cliccando sul nome della persona si accede alla url caricata in website
    - **Nolink** il link sulla scheda persona è disattivato
-6. Selezionare nella colonna di destra il **Ruolo persona**
+6. Selezionare nella colonna di destra il **Ruolo persona** 
 7. Cliccare su **Pubblica** o **Aggiorna**.
 
+Per modificare o aggiungere un ruolo persona Navigare in **PERSONE → Ruolo di persona**.
 ---
 
 ## 4.8 Progetti
