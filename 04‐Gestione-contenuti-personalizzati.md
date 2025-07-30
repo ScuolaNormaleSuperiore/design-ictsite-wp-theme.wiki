@@ -165,14 +165,20 @@ Le schede progetto sono collegate ad altri contenuti come **Uffici** e **Persone
 
 **Creazione/modifica**
 1. Accedere al backend WordPress (`/wp-admin`).
-2. Navigare in **ALLEGATI → Aggiungi un oggetto**.
+2. Navigare in **PROGETTI → Aggiungi un oggetto**.
 3. Inserire nell'editor a blocchi Gutenberg:
-   - **Titolo** (il nome che poi viene visualizzato nelle pagine del servizio)
-   - **Contenuto** (testo descrittivo del documento visualizzato nella pagina generale dei documenti)
-4. Modalità di accesso all'allegato
-   - **link** inserire la url della documentazione online
-   - **allegato** effettuare l'upload della documentazione
-6. Cliccare su **Pubblica** o **Aggiorna**.
+   - **Titolo** (il nome che poi viene visualizzato nelle pagine dei progetti)
+   - **Contenuto** (testo descrittivo del progetto visualizzato nella scheda progetti)
+4. Nella sezione project fields
+   - **Short description** l'abstract visualizzato nella scheda progetto in home o nell'elenco progetti
+   - **Priority** consente di impostare un ordine di visualizzazione
+   - **Start date** data di inizio del progetto
+   - **End date date** data di fine del progetto
+   - **archived** flag che consente di archiviare il progetto (non più visibile in home e negli elenchi)
+   - **Video** url per creare un box video con gestione coookie da visualizzare nella pagina di dettaglio del progetto
+   - **Show in carousel** attiva la visualizzazione nel carousel in home page (se attivo)
+   - **Show in home** attiva la visualizzazione nelle sezioni specifiche in home page
+   - **Related items** attiva la visualizzazione nel carousel in home page (se attivo)
 
 ---
 
@@ -182,13 +188,23 @@ Il contenuto di tipo **ALLEGATI** consente di gestire la documentazione da pubbl
 
 **Creazione/modifica**
 1. Accedere al backend WordPress (`/wp-admin`).
-2. Navigare in **ALLEGATI → Aggiungi un oggetto**.
+2. Navigare in **PROGETTI → Aggiungi un oggetto**.
 3. Inserire nell'editor a blocchi Gutenberg:
-   - **Titolo** (il nome che poi viene visualizzato nelle pagine del servizio)
-   - **Contenuto** (testo descrittivo del documento visualizzato nella pagina generale dei documenti)
-4. Modalità di accesso all'allegato
-   - **link** inserire la url della documentazione online
-   - **allegato** effettuare l'upload della documentazione
+   - **Titolo** (il nome che poi viene visualizzato nelle pagine dei progetti)
+   - **Contenuto** (testo descrittivo del progetto visualizzato nella scheda progetti)
+4. Nella sezione project fields
+   - **Short description** l'abstract visualizzato nella scheda progetto in home o nell'elenco progetti
+   - **Priority** consente di impostare un ordine di visualizzazione
+   - **Start date** data di inizio del progetto
+   - **End date date** data di fine del progetto
+   - **archived** flag che consente di archiviare il progetto (non più visibile in home e negli elenchi)
+   - **Video** url per creare un box video con gestione coookie da visualizzare nella pagina di dettaglio del progetto
+   - **Show in carousel** attiva la visualizzazione nel carousel in home page (se attivo)
+   - **Show in home** attiva la visualizzazione nelle sezioni specifiche in home page
+   - **Related items** imposta la relazione con oggetti di tipo pagine, articoli, eventi
+   - **Related office** imposta la relazione con oggetti di tipo ufficio
+   - **Participants** imposta la relazione con oggetti di tipo persona
+5. Impostare immagine in evidenza nella barra di sinistra di wordpress
 6. Cliccare su **Pubblica** o **Aggiorna**.
 
 ---
