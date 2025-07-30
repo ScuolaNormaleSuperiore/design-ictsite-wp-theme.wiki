@@ -1,7 +1,4 @@
-# 🏠 Configurazione della homepage – Sito ICT
-
-La configurazione della homepage del sito ICT avviene tramite una sezione dedicata accessibile dalla **Bacheca di WordPress**, sotto la voce:
-
+La configurazione della homepage del sito ICT avviene tramite una sezione dedicata accessibile dalla **Bacheca di WordPress**, sotto la voce **Sito ICT**
 
 Da qui è possibile gestire in modo centralizzato tutti gli elementi dinamici e strutturali della homepage, tramite una serie di schede organizzate per aree tematiche.
 
