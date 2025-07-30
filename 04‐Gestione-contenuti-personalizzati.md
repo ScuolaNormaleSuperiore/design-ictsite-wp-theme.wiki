@@ -259,24 +259,32 @@ Le notizie possono essere **classificate per categoria** (es. avvisi, aggiorname
 
 ## 4.11 Banner
 
-Il contenuto di tipo **ALLEGATI** consente di gestire la documentazione da pubblicare sul sito ICT. E' possibile creare un oggetto di tipo allegato caricando un documento o inserendo un link a materiale disponibile online. La documentazione sarà poi disponibile nella sezione **documentazione** delle pagine dei singoli servizi (nei quali è impostata la relazione con allegati) e in una pagina riepilogativa che contiene tutta la documentazione.  
+Il content type **Banner** viene utilizzato per la pubblicazione di elementi grafici promozionali nella homepage, con lo scopo di evidenziare eventi, iniziative, scadenze o comunicazioni rilevanti.
+
+I banner possono essere gestiti in rotazione (carousel) o in posizione fissa, a seconda del tema grafico e delle impostazioni configurate. Possono essere attivati e disattivati manualmente o tramite programmazione temporale.
 
 **Creazione/modifica**
 1. Accedere al backend WordPress (`/wp-admin`).
-2. Navigare in **ALLEGATI → Aggiungi un oggetto**.
+2. Navigare in **BANNER → Aggiungi un oggetto**.
 3. Inserire nell'editor a blocchi Gutenberg:
-   - **Titolo** (il nome che poi viene visualizzato nelle pagine del servizio)
-   - **Contenuto** (testo descrittivo del documento visualizzato nella pagina generale dei documenti)
-4. Modalità di accesso all'allegato
-   - **link** inserire la url della documentazione online
-   - **allegato** effettuare l'upload della documentazione
+   - **Titolo** (il titolo visualizzato nel banner)
+   - **Contenuto** (testo descrittivo visibile nel banner)
+4. Nella sezione *banner fields*
+   - **Section** il nome della sezione
+   - **Prioriyy** gestisce la priorità in caso di più banner
+   - **button label** label visualizzata sul bottone (se vuoto il bottone scompare)
+   - **button link** url della destinazione del click sul bottone
+   - **new window** imposta la visualizzazione su una nuova finestra
+5. imposta immagine in evidenza (sfondo del blocco banner)
 6. Cliccare su **Pubblica** o **Aggiorna**.
+
+> 📌 I banner hanno una funzione di **comunicazione visiva immediata** e vanno utilizzati con moderazione per evitare sovraccarichi informativi.
 
 ---
 
 ## 4.12 Sponsor
 
-Il contenuto di tipo **ALLEGATI** consente di gestire la documentazione da pubblicare sul sito ICT. E' possibile creare un oggetto di tipo allegato caricando un documento o inserendo un link a materiale disponibile online. La documentazione sarà poi disponibile nella sezione **documentazione** delle pagine dei singoli servizi (nei quali è impostata la relazione con allegati) e in una pagina riepilogativa che contiene tutta la documentazione.  
+Il content type **Sponsor** è utilizzato per gestire e visualizzare i loghi e i link relativi a enti finanziatori, partner istituzionali o aziende che supportano attività, eventi o progetti dell’Ateneo.
 
 **Creazione/modifica**
 1. Accedere al backend WordPress (`/wp-admin`).
@@ -284,7 +292,14 @@ Il contenuto di tipo **ALLEGATI** consente di gestire la documentazione da pubbl
 3. Inserire nell'editor a blocchi Gutenberg:
    - **Titolo** (il nome che poi viene visualizzato nelle pagine del servizio)
    - **Contenuto** (testo descrittivo del documento visualizzato nella pagina generale dei documenti)
-4. Modalità di accesso all'allegato
-   - **link** inserire la url della documentazione online
-   - **allegato** effettuare l'upload della documentazione
+4. Nella sezione *sponsor fields*
+   - **Priority** gestisce la priorità 
+   - **external link** url della destinazione del click sul bottone (se vuoto il link è disattivato)
+5. carica il logo impostando l'immagine in evidenza 
 6. Cliccare su **Pubblica** o **Aggiorna**.
+
+Gli sponsor vengono mostrati in una sezione dedicata della **home page** del sito.
+
+>  Il content type può essere utilizzato anche per visualizzare **patrocini istituzionali** o collaborazioni strategiche.
+
+> Si consiglia di utilizzare immagini logo con proporzioni simili (stessa altezza in particolare) per migliorare l'effetto 
