@@ -162,7 +162,6 @@ Il content type **Progetti** consente di descrivere e documentare le attività p
 
 Le schede progetto sono collegate ad altri contenuti come **Uffici** e **Persone**, permettendo di tracciare relazioni organizzative e responsabilità. Questo facilita la consultazione e la valorizzazione delle iniziative in corso o concluse.
 
-
 **Creazione/modifica**
 1. Accedere al backend WordPress (`/wp-admin`).
 2. Navigare in **PROGETTI → Aggiungi un oggetto**.
@@ -177,33 +176,49 @@ Le schede progetto sono collegate ad altri contenuti come **Uffici** e **Persone
    - **archived** flag che consente di archiviare il progetto (non più visibile in home e negli elenchi)
    - **Video** url per creare un box video con gestione coookie da visualizzare nella pagina di dettaglio del progetto
    - **Show in carousel** attiva la visualizzazione nel carousel in home page (se attivo)
-   - **Show in home** attiva la visualizzazione nelle sezioni specifiche in home page
-   - **Related items** attiva la visualizzazione nel carousel in home page (se attivo)
-
----
-
-## 4.9 Eventi
-
-Il contenuto di tipo **ALLEGATI** consente di gestire la documentazione da pubblicare sul sito ICT. E' possibile creare un oggetto di tipo allegato caricando un documento o inserendo un link a materiale disponibile online. La documentazione sarà poi disponibile nella sezione **documentazione** delle pagine dei singoli servizi (nei quali è impostata la relazione con allegati) e in una pagina riepilogativa che contiene tutta la documentazione.  
-
-**Creazione/modifica**
-1. Accedere al backend WordPress (`/wp-admin`).
-2. Navigare in **PROGETTI → Aggiungi un oggetto**.
-3. Inserire nell'editor a blocchi Gutenberg:
-   - **Titolo** (il nome che poi viene visualizzato nelle pagine dei progetti)
-   - **Contenuto** (testo descrittivo del progetto visualizzato nella scheda progetti)
-4. Nella sezione project fields
-   - **Short description** l'abstract visualizzato nella scheda progetto in home o nell'elenco progetti
-   - **Priority** consente di impostare un ordine di visualizzazione
-   - **Start date** data di inizio del progetto
-   - **End date date** data di fine del progetto
-   - **archived** flag che consente di archiviare il progetto (non più visibile in home e negli elenchi)
-   - **Video** url per creare un box video con gestione coookie da visualizzare nella pagina di dettaglio del progetto
    - **Show in carousel** attiva la visualizzazione nel carousel in home page (se attivo)
    - **Show in home** attiva la visualizzazione nelle sezioni specifiche in home page
    - **Related items** imposta la relazione con oggetti di tipo pagine, articoli, eventi
    - **Related office** imposta la relazione con oggetti di tipo ufficio
    - **Participants** imposta la relazione con oggetti di tipo persona
+5. Impostare immagine in evidenza nella barra di sinistra di wordpress
+6. Cliccare su **Pubblica** o **Aggiorna**.
+
+---
+
+## 4.9 Eventi
+
+Il content type **Eventi** è utilizzato per pubblicare e promuovere appuntamenti, incontri, seminari, conferenze o attività di interesse per la comunità accademica e il pubblico esterno.
+
+Gli eventi possono essere **filtrati per categoria** e visualizzati in forma **cronologica o evidenziata** nella home page o in sezioni tematiche. È inoltre possibile collegare un evento ad altri contenuti come **Progetti**, **Uffici** o **Persone**.
+
+**Creazione/modifica**
+1. Accedere al backend WordPress (`/wp-admin`).
+2. Navigare in **EVENTI → Aggiungi un oggetto**.
+3. Inserire nell'editor a blocchi Gutenberg:
+   - **Titolo** il nome che poi viene visualizzato nelle pagine degli eventi
+   - **Contenuto** testo descrittivo del progetto visualizzato nella scheda evento
+4. Nella sezione *event fields*
+   - **Short description** l'abstract visualizzato nella card evento in home o in elenco
+   - **Start date** data di inizio dell'evento
+   - **End date date** data di fine dell'evento
+   - **Start hour** ora di inizio dell'evento
+   - **End our** ora di fine dell'evento
+   - **email** mail di contatto
+   - **telephone** telefono di contatto
+   - **location** consente di indicare la posizione selezionandola o cercandola su una mappa OpenStreetMAp, la mappa sarà visualizzata nella scheda evento
+   - **website** url di un sito di riferimento per l'evento
+   - **attachment** eventuale allegato (es. locandina) per l'evento
+   - **detail link** modalità di gestione del link sulla scheda evento
+   -- **Attachment** cliccando sull'evento si scarica il file allegato
+   -- **Website** cliccando sull'evento si accede alla url caricata in website
+   -- **Nolink** il link sull'evento è disattivato
+   - **Video** url per creare un box video con gestione coookie da visualizzare nella pagina di dettaglio del progetto
+   - **Show in carousel** attiva la visualizzazione nel carousel in home page (se attivo)
+   - **Show in carousel** attiva la visualizzazione nel carousel in home page (se attivo)
+   - **Show in home** attiva la visualizzazione nelle sezioni specifiche in home page
+   - **Related items** imposta la relazione con oggetti di tipo pagine, articoli, eventi
+   - **Related office** imposta la relazione con oggetti di tipo ufficio
 5. Impostare immagine in evidenza nella barra di sinistra di wordpress
 6. Cliccare su **Pubblica** o **Aggiorna**.
 
