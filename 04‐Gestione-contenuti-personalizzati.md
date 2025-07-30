@@ -153,12 +153,15 @@ Il content type **Persone** rappresenta le schede individuali del personale dei 
 6. Selezionare nella colonna di destra il **Ruolo persona** 
 7. Cliccare su **Pubblica** o **Aggiorna**.
 
-Per modificare o aggiungere un ruolo persona Navigare in **PERSONE → Ruolo di persona**.
+> Per modificare o aggiungere un ruolo persona Navigare in **PERSONE → Ruolo di persona**.
 ---
 
 ## 4.8 Progetti
 
-Il contenuto di tipo **ALLEGATI** consente di gestire la documentazione da pubblicare sul sito ICT. E' possibile creare un oggetto di tipo allegato caricando un documento o inserendo un link a materiale disponibile online. La documentazione sarà poi disponibile nella sezione **documentazione** delle pagine dei singoli servizi (nei quali è impostata la relazione con allegati) e in una pagina riepilogativa che contiene tutta la documentazione.  
+Il content type **Progetti** consente di descrivere e documentare le attività progettuali in cui i servizi ICT sono coinvolti, sia a livello interno che in collaborazione con enti esterni. Ogni progetto può includere informazioni quali titolo, descrizione, struttura responsabile, partecipanti e obiettivi.
+
+Le schede progetto sono collegate ad altri contenuti come **Uffici** e **Persone**, permettendo di tracciare relazioni organizzative e responsabilità. Questo facilita la consultazione e la valorizzazione delle iniziative in corso o concluse.
+
 
 **Creazione/modifica**
 1. Accedere al backend WordPress (`/wp-admin`).
