@@ -4,13 +4,18 @@ Questa sezione descrive la struttura tecnica e funzionale del sito ICT basato su
 
 ---
 
-## Tema e child theme
+## Tema
 
 Il sito utilizza un tema personalizzato basato sul modello di sito federato della Scuola Normale [Codice sorgente](https://github.com/ScuolaNormaleSuperiore/design-laboratori-wordpress-theme):
 
-- **Tema genitore**: `[nome-tema-base]` (es. Astra, GeneratePress, Kadence, ecc.)
+### Installazione del tema
 
-> **Nota:** Le modifiche ai file del tema child devono essere effettuate solo da personale tecnico autorizzato e versionate tramite Git.
+#### Da file `.zip` (es. tema personalizzato)
+
+1. Scarica il file `.zip` del tema dal repository (tasto code → download zip) 
+2. Vai sulla dashboard di wordpress in  **Aspetto → Temi → Aggiungi nuovo → Carica tema**
+3. Seleziona il file `.zip` dal tuo computer
+4. Clicca su **Installa ora**, quindi **Attiva**
 
 ---
 
@@ -21,15 +26,8 @@ Il sito utilizza i seguenti plugin fondamentali (l’elenco è indicativo):
 | Plugin | Funzione |
 |--------|----------|
 | **Advanced Custom Fields (ACF)** | Campi personalizzati per contenuti avanzati |
-| **Yoast SEO** | Ottimizzazione per i motori di ricerca |
-| **WPForms / Contact Form 7** | Gestione moduli di contatto |
-| **Enable Media Replace** | Sostituzione file media esistenti |
-| **User Role Editor** | Personalizzazione ruoli utente |
-| **WP Super Cache / LiteSpeed Cache** | Ottimizzazione prestazioni |
-| **Redirection** | Gestione redirect URL |
-| **Limit Login Attempts Reloaded** | Sicurezza accessi |
-
-> 🔎 Altri plugin possono essere installati per funzionalità specifiche, ad esempio mappa interattiva, gestione eventi, cookie banner, ecc.
+| **ACF OpenStreetMap Field** | Versione configurabile di OpenStreetMat per ACF |
+| **Polylang** | Gestione del multilingua |
 
 ---
 
