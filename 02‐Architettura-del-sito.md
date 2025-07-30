@@ -6,7 +6,7 @@ Questa sezione descrive la struttura tecnica e funzionale del sito ICT basato su
 
 ## Tema
 
-Il sito utilizza un tema personalizzato basato sul modello di sito federato della Scuola Normale [Pagina del progetto](https://github.com/ScuolaNormaleSuperiore/design-laboratori-wordpress-theme):
+Il sito utilizza un tema personalizzato basato sul modello di sito federato della Scuola Normale [(vai alla pagina del progetto)](https://github.com/ScuolaNormaleSuperiore/design-laboratori-wordpress-theme):
 
 ### Installazione del tema
 
