@@ -76,6 +76,33 @@ Eventuali ambienti di staging o test devono replicare fedelmente la configurazio
 
 ---
 
+##  Integrazioni
+
+Il sito è predisposto per l’integrazione con alcuni strumenti esterni, utili per la gestione della comunicazione e il monitoraggio del traffico web.
+
+### ✉️ Integrazione con Brevo (Mailing list)
+
+È possibile collegare il sito alla piattaforma **Brevo** (ex Sendinblue) per:
+- Gestire l’iscrizione a newsletter direttamente dal sito
+- Collegare moduli di contatto a liste specifiche
+- Automatizzare flussi di email a partire da eventi sul sito
+
+L'integrazione può essere configurata tramite API key e modulo dedicato.
+
+###  Integrazione con Web Analytics Italia (WAI)
+
+Il sito supporta l’uso di **Web Analytics Italia**, la piattaforma pubblica nazionale per il monitoraggio del traffico dei siti web della Pubblica Amministrazione.
+
+L’integrazione consente:
+- Raccolta anonimizzata dei dati di navigazione
+- Conformità con le linee guida AGID
+- Tracciamento accessi, pagine più visitate, origini del traffico
+
+Il codice di tracciamento può essere inserito tramite l’area **Opzioni avanzate** nella configurazione del sito.
+
+---
+
+
 ## Note finali
 
 Eventuali personalizzazioni significative del sito (integrazione con altri sistemi, API, hook WordPress) sono documentate nella sezione [Personalizzazioni e sviluppo](./Sviluppo).
