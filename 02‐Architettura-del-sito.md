@@ -33,10 +33,10 @@ Il sito utilizza i seguenti plugin fondamentali (l’elenco è indicativo):
 
 ## Gerarchia delle pagine e struttura dei menu
 
-Il sito è strutturato in sezioni principali (macroaree) organizzate secondo una gerarchia coerente. Esempio tipico:
+Il sito è strutturato in sezioni principali (macroaree) organizzate secondo una gerarchia coerente. 
 
-indicare la struttura
-
+- Gruppi di servizio
+-- Servizi
 
 I menu sono configurabili da **Aspetto → Menu** nel backend WordPress.
 
