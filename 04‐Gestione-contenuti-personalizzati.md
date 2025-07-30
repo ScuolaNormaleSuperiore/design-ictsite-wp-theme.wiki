@@ -7,7 +7,7 @@ Questa sezione descrive le operazioni necessarie per creare, modificare e organi
 
 I **gruppi di servizi** rappresentano i contenitori tematici degli contenuti di tipo **servizi** (es. “Applicativi e piattaforme”, “Accesso alla rete”).
 
-** Creazione/modifica**
+**Creazione/modifica**
 1. Accedere al backend WordPress (`/wp-admin`).
 2. Navigare in **Gruppi servizi → Aggiungi un oggetto**.
 3. Inserire:
