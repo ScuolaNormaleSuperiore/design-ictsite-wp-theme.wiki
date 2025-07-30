@@ -43,6 +43,7 @@ Le **pagine** rappresentano i contenuti istituzionali e statici del sito (es. �
 5. Cliccare su **Pubblica** o **Aggiorna**.
 
 > 💡 *Usa titoli coerenti, paragrafi brevi e sottotitoli chiari (H2, H3) per facilitare la lettura.*
+
 > ⚠️ *Nel template è stata aggiunta la possibilità di mettere in relazione la pagina con oggetti di tipo notizia, pagina, evento e articolo visualizzate con card dopo il contenuto della pagina (prima del footer)*
 ---
 
