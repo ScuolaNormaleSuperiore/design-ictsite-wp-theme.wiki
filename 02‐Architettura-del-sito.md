@@ -76,11 +76,11 @@ Eventuali ambienti di staging o test devono replicare fedelmente la configurazio
 
 ---
 
-##  Integrazioni
+## Integrazioni
 
 Il sito è predisposto per l’integrazione con alcuni strumenti esterni, utili per la gestione della comunicazione e il monitoraggio del traffico web.
 
-### ✉️ Integrazione con Brevo (Mailing list)
+### Integrazione con Brevo (Mailing list)
 
 È possibile collegare il sito alla piattaforma **Brevo** (ex Sendinblue) per:
 - Gestire l’iscrizione a newsletter direttamente dal sito
@@ -89,7 +89,7 @@ Il sito è predisposto per l’integrazione con alcuni strumenti esterni, utili 
 
 L'integrazione può essere configurata tramite API key e modulo dedicato.
 
-###  Integrazione con Web Analytics Italia (WAI)
+### Integrazione con Web Analytics Italia (WAI)
 
 Il sito supporta l’uso di **Web Analytics Italia**, la piattaforma pubblica nazionale per il monitoraggio del traffico dei siti web della Pubblica Amministrazione.
 
