@@ -40,7 +40,7 @@ Controlla l’**attivazione e l’ordine** delle sezioni visibili nella homepage
 
 Ogni sezione può essere:
 - Attivata/disattivata con un toggle
-- Ordinata tramite trascinamento drag & drop
+- Ordinata tramite bottoni ordinamento
 
 ---
 
@@ -53,35 +53,34 @@ Configurazioni relative all’impaginazione e struttura visiva:
 - Allineamento dei contenuti (centrato, a sinistra)
 - Visualizzazione su mobile
 
-> 🧩 Alcune opzioni dipendono dal tema grafico attivo e dal supporto dei blocchi personalizzati.
+>  Alcune opzioni dipendono dal tema grafico attivo e dal supporto dei blocchi personalizzati.
 
 ---
 
-## 🖼️ 5. Hero principale
+##  5. Hero principale
 
 Gestione del blocco introduttivo principale (hero) della homepage:
 
 - Titolo e testo descrittivo
 - Immagine o sfondo dinamico
 - Pulsanti con link a pagine interne/esterne
-- Altezza del blocco (es. intera viewport, compatta)
 
-> 🎨 Usare immagini ottimizzate per il web in rapporto 16:9 o 21:9 per evitare tagli indesiderati.
+>  Usare immagini ottimizzate per il web in rapporto 16:9 o 21:9 per evitare tagli indesiderati.
 
 ---
 
-## 📞 6. Contatti del sito
+##  6. Contatti del sito
 
 Configurazione dei contatti istituzionali da mostrare nel footer o nella sezione dedicata:
 
 - Email di riferimento
 - Telefono
-- Ufficio/Struttura di competenza
-- Orari di contatto
+- Indirizzo
+- Configurazione SMTP per posta inviata
 
 ---
 
-## 🌐 7. Social media
+##  7. Social media
 
 Gestione dei link ai canali social ufficiali:
 
@@ -92,33 +91,25 @@ Gestione dei link ai canali social ufficiali:
 
 ---
 
-## 📨 8. Opzioni della Newsletter
+##  8. Opzioni della Newsletter
 
-Attivazione e configurazione della sezione **Newsletter** nella homepage:
+Attivazione e configurazione della sezione **Newsletter** (integrata con brevo) nella homepage:
 
-- Testo introduttivo (call to action)
-- Link al modulo di iscrizione o integrazione con provider esterno (Mailchimp, Brevo, ecc.)
-- Attivazione popup o sezione fissa
+- token API integrazione (ricavabile dal pannello di controllo brevo)
+- id della lista BREVO
+- id del template BREVO (modello di gestione del doppio OPTIN)
 
 ---
 
-## 🧪 9. Opzioni avanzate
+## 9. Opzioni avanzate
 
 Sezione dedicata a configurazioni extra, destinate ad amministratori:
 
 - Codice di monitoraggio (Google Analytics, Matomo, ecc.)
-- Script personalizzati nella homepage (es. tag manager)
-- Integrazione con plugin esterni o widget dinamici
-- Controllo cache o preload di sezioni critiche
+- Gestione multilingua
+- Gestione API rest 
+- Gestione SEO
+- Gestione API XMLRPC
+- Gestione contatori di pagina (interni al portale)
 
 ---
-
-## ✅ Salvataggio e anteprima
-
-Dopo ogni modifica, cliccare su **Salva modifiche** in fondo alla pagina.
-
-> 🧪 Alcune modifiche potrebbero non essere immediatamente visibili se il sito usa plugin di cache: in tal caso svuotare la cache o forzare l’aggiornamento della pagina.
-
----
-
-Per dubbi o richieste di personalizzazione avanzata, contattare il referente tecnico ICT o aprire una segnalazione.
