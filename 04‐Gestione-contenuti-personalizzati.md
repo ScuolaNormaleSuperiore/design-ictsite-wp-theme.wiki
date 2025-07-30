@@ -129,18 +129,31 @@ Il contenuto di tipo **ALLEGATI** consente di gestire la documentazione da pubbl
 
 ## 4.7 Persone
 
-Il contenuto di tipo **ALLEGATI** consente di gestire la documentazione da pubblicare sul sito ICT. E' possibile creare un oggetto di tipo allegato caricando un documento o inserendo un link a materiale disponibile online. La documentazione sarà poi disponibile nella sezione **documentazione** delle pagine dei singoli servizi (nei quali è impostata la relazione con allegati) e in una pagina riepilogativa che contiene tutta la documentazione.  
+## 👤 Persone
 
+Il content type **Persone** rappresenta le schede individuali del personale dei servizi IT. Ogni scheda può includere informazioni come nome, ruolo, struttura di afferenza, contatti, biografia e collegamenti a progetti o incarichi. Le schede possono essere collegate a Uffici e Progetti per facilitare la navigazione e l’organizzazione dei contenuti.
+ 
 **Creazione/modifica**
 1. Accedere al backend WordPress (`/wp-admin`).
-2. Navigare in **ALLEGATI → Aggiungi un oggetto**.
+2. Navigare in **PERSONE → Aggiungi un oggetto**.
 3. Inserire nell'editor a blocchi Gutenberg:
-   - **Titolo** (il nome che poi viene visualizzato nelle pagine del servizio)
-   - **Contenuto** (testo descrittivo del documento visualizzato nella pagina generale dei documenti)
-4. Modalità di accesso all'allegato
-   - **link** inserire la url della documentazione online
-   - **allegato** effettuare l'upload della documentazione
-6. Cliccare su **Pubblica** o **Aggiorna**.
+   - **Titolo** (il nome che poi viene visualizzato nella scheda persona)
+   - **Contenuto** (la biografia breve)
+4. Nella sezione person fields 
+   - **Name** nome
+   - **Surname** cognome
+   - **Honorific** (il titolo)
+   - **Email** (indirizzo email)
+   - **Telephone** (numero di telefono)
+   - **Website** (url di un sito web)
+   - **Attachment** (caricamento di un allegato, es. per CV)
+5. Seleziona la modalità di accesso alla pagina persona (detail link)
+   - **Detail page** cliccando sul nome della persona si accede alla scheda di dettaglio locale al sito
+   - **Attachment** cliccando sul nome della persona si scarica il file allegato
+   - **Website** cliccando sul nome della persona si accede alla url caricata in website
+   - **Nolink** il link sulla scheda persona è disattivato
+6. Selezionare nella colonna di destra il **Ruolo persona**
+7. Cliccare su **Pubblica** o **Aggiorna**.
 
 ---
 
