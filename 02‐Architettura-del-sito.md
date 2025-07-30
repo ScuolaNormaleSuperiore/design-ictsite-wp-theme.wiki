@@ -12,7 +12,7 @@ Il sito utilizza un tema personalizzato basato sul modello di sito federato dell
 
 #### Da file `.zip` (es. tema personalizzato)
 
-1. Scarica il file `.zip` del tema dal repository (tasto code → download zip) 
+1. Scarica il file `.zip` del tema dal repository (https://github.com/ScuolaNormaleSuperiore/design-ictsite-wp-theme) (tasto code → download zip) 
 2. Vai sulla dashboard di wordpress in  **Aspetto → Temi → Aggiungi nuovo → Carica tema**
 3. Seleziona il file `.zip` dal tuo computer
 4. Clicca su **Installa ora**, quindi **Attiva**
